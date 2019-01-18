@@ -4,7 +4,7 @@
 <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
 </head>
 <body>
-<center>********############### 2019年03月14日最新地址：###############********</center>
+<center><strong>############### 2019年03月14日最新地址：###############</strong></center>
 <p><a href="https://www.xingzhiyin.tv/" rel="nofollow">http://www.xingzhiyin.tv</a></p>
 <p><a href="https://www.dongjingliang.net/" rel="nofollow">http://www.xingzhiyin.net</a></p>
 <p>请收藏这个页面。如果发现打不开或者被跳转的情况，请及时联系<a href="mailto://2019dj@gmail.com" rel="nofollow">2019dj@gmail.com</a></p>
