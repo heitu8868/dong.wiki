@@ -6,7 +6,7 @@
 <body>
 <center><strong>############### 2019年03月14日最新地址：###############</strong></center>
 <p><a href="http://www.xingzhiyin.tv/" rel="nofollow">http://www.xingzhiyin.tv</a></p>
-<p><a href="http://www.dongjingliang.net/" rel="nofollow">http://www.xingzhiyin.net</a></p>
+<p><a href="http://www.xingzhiyin.net/" rel="nofollow">http://www.xingzhiyin.net</a></p>
 <p>请收藏这个页面。如果发现打不开或者被跳转的情况，请及时联系<a href="mailto://2019dj@gmail.com" rel="nofollow">2019dj@gmail.com</a></p>
 <p>如最新网址失效请使用<a href="https://www.baacloud.net/" rel="nofollow">免费翻墙工具</a>访问本站永久网址<a href="http://www.xingzhiyin.com/" rel="nofollow">xingzhiyin.com</a></p>
 </body>
