@@ -2,10 +2,9 @@
 <html xmlns="http://www.w3.org/1999/xhtml">
 <head>
 <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
-<title>性知音</title>
 </head>
 <body>
-<p>********############### 2019年03月14日最新地址：###############********</p>
+<center>********############### 2019年03月14日最新地址：###############********</center>
 <p><a href="https://www.xingzhiyin.tv/" rel="nofollow">http://www.xingzhiyin.tv</a></p>
 <p><a href="https://www.dongjingliang.net/" rel="nofollow">http://www.xingzhiyin.net</a></p>
 <p>请收藏这个页面。如果发现打不开或者被跳转的情况，请及时联系<a href="mailto://2019dj@gmail.com" rel="nofollow">2019dj@gmail.com</a></p>
